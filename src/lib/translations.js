@@ -37,6 +37,8 @@ export const translations = {
         },
       ],
     },
+    glance: {"label": "Planned tour format", "items": ["About 3 hours", "Starts around 6 pm", "Up to 8 people", "English or Spanish", "Food and a drink at every stop"]},
+    route: {"kicker": "Your night", "title": "A night out, stop by stop", "items": [["Namba, early evening", "Meet near Namba Station. Quick hello, then we walk into the lights."], ["Hozenji Yokocho", "A quiet stone alley lit by lanterns, with a small temple covered in moss. A calm start before the noise."], ["Dotonbori", "Takoyaki and kushikatsu by the canal, plus the stories behind the famous signs."], ["Ura-Namba", "The back streets locals love: tiny izakaya and standing bars where we sit with the regulars."]], "note": "Stops can change with the season and opening hours."},
     waitlist: {
       kicker: "Tours open soon",
       title: "Get the first tour dates",
@@ -77,6 +79,10 @@ export const translations = {
         {
           q: "It's my first time in Japan. Is that OK?",
           a: "That's exactly who these tours are for. No Japanese needed and no question is too small.",
+        },
+        {
+          q: "Can you handle food allergies or diets?",
+          a: "Yes, tell me when you sign up: vegetarian, no pork, no seafood or allergies. I'll plan stops that work for you. Small kitchens can't always guarantee allergy-free food, so I'll be honest about each place.",
         },
       ],
     },
@@ -145,6 +151,8 @@ export const translations = {
         },
       ],
     },
+    glance: {"label": "Formato previsto del tour", "items": ["Unas 3 horas", "Empieza sobre las 6 pm", "Hasta 8 personas", "Español o inglés", "Comida y bebida en cada parada"]},
+    route: {"kicker": "Tu noche", "title": "Una noche de salida, parada a parada", "items": [["Namba, al anochecer", "Nos vemos cerca de la estación de Namba. Un saludo rápido y caminamos hacia las luces."], ["Hozenji Yokocho", "Un callejón de piedra iluminado con farolillos y un pequeño templo cubierto de musgo. Un comienzo tranquilo antes del ruido."], ["Dotonbori", "Takoyaki y kushikatsu junto al canal, y las historias detrás de los letreros famosos."], ["Ura-Namba", "Las calles traseras que adoran los locales: izakayas pequeñitos y bares de pie donde nos sentamos con los de siempre."]], "note": "Las paradas pueden cambiar según la temporada y los horarios."},
     waitlist: {
       kicker: "Muy pronto",
       title: "Recibe las primeras fechas",
@@ -185,6 +193,10 @@ export const translations = {
         {
           q: "Es mi primera vez en Japón. ¿Está bien?",
           a: "Justo para eso son estos tours. No necesitas hablar japonés y ninguna pregunta es demasiado pequeña.",
+        },
+        {
+          q: "¿Puedes adaptarte a alergias o dietas?",
+          a: "Sí, dímelo al apuntarte: vegetariano, sin cerdo, sin mariscos o alergias. Planeo paradas que funcionen para ti. Las cocinas pequeñas no siempre pueden garantizar comida sin alérgenos, así que te diré la verdad sobre cada lugar.",
         },
       ],
     },
@@ -253,6 +265,8 @@ export const translations = {
         },
       ],
     },
+    glance: {"label": "予定しているツアー内容", "items": ["約3時間", "18時ごろスタート", "最大8名", "英語またはスペイン語", "各お店で料理とドリンク付き"]},
+    route: {"kicker": "今夜のコース", "title": "夜の大阪を、1軒ずつ", "items": [["夕方のなんば", "なんば駅の近くで集合。あいさつをしたら、光の中へ歩いて向かいます。"], ["法善寺横丁", "提灯に照らされた静かな石畳の路地と、苔に覆われた小さなお寺。にぎやかになる前の、落ち着いたスタートです。"], ["道頓堀", "川沿いでたこ焼きと串カツ。有名な看板にまつわる話もご紹介します。"], ["裏なんば", "地元の人が愛する路地裏へ。小さな居酒屋や立ち飲み屋で、常連さんと一緒に過ごします。"]], "note": "季節や営業時間によって、立ち寄るお店が変わることがあります。"},
     waitlist: {
       kicker: "まもなく開始",
       title: "最初の日程を受け取る",
@@ -293,6 +307,10 @@ export const translations = {
         {
           q: "日本ははじめてですが大丈夫？",
           a: "まさにそんな方のためのツアーです。日本語は必要ありません。どんな小さな質問でもどうぞ。",
+        },
+        {
+          q: "アレルギーや食事制限に対応できる？",
+          a: "はい、登録時に教えてください：ベジタリアン、豚肉なし、魚介なし、アレルギーなど。合うお店を選んでコースを組みます。小さなお店ではアレルゲンを完全に避けられないこともあるので、お店ごとに正直にお伝えします。",
         },
       ],
     },

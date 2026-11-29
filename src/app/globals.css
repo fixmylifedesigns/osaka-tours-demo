@@ -1,87 +1,77 @@
 @import "tailwindcss";
 
-/* Site colors and fonts: Osaka at night. Change a color here and it updates everywhere. */
+/* Site colors and fonts. Change a color here and it updates everywhere. */
 @theme {
-  --color-night: #0c0a16; /* page background */
-  --color-night-2: #161325; /* cards */
-  --color-night-3: #262039; /* borders, inputs */
-  --color-paper: #f7f1e8; /* main text */
-  --color-mute: #b4adc6; /* soft text */
-  --color-neon: #ff3d8b; /* neon pink */
-  --color-neon-dark: #e0206f;
-  --color-cyan: #2de2ff; /* neon cyan */
-  --color-gold: #ffcc4d; /* lantern gold */
-  --color-lantern: #ff5a36; /* chochin red */
+  --color-washi: #faf6ef; /* paper background */
+  --color-washi-deep: #f1e9dc;
+  --color-sumi: #221c1a; /* ink text */
+  --color-shu: #b8322a; /* torii vermilion */
+  --color-shu-dark: #93251f;
+  --color-sakura: #f3c6cf;
+  --color-sakura-deep: #d9768a;
+  --color-kin: #b08d57; /* soft gold */
 
-  --font-display: "Dela Gothic One", "Zen Kaku Gothic New", system-ui, sans-serif;
+  --font-serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
   --font-sans: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
 }
 
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
-  color-scheme: dark;
 }
 
 body {
-  background: var(--color-night);
-  color: var(--color-paper);
+  background: var(--color-washi);
+  color: var(--color-sumi);
   font-family: var(--font-sans);
 }
 
-/* Neon glow text */
-.neon-pink {
-  color: #ffe3ef;
-  text-shadow: 0 0 4px #ff3d8b, 0 0 12px #ff3d8b, 0 0 28px rgba(255, 61, 139, 0.7);
-}
-.neon-cyan {
-  color: #e6fbff;
-  text-shadow: 0 0 4px #2de2ff, 0 0 12px #2de2ff, 0 0 28px rgba(45, 226, 255, 0.6);
-}
-
-.flicker {
-  animation: flicker 6s infinite;
-}
-@keyframes flicker {
-  0%, 18%, 22%, 25%, 53%, 57%, 100% { opacity: 1; }
-  20%, 24%, 55% { opacity: 0.45; }
+/* Seigaiha (blue-ocean wave) pattern used on section bands */
+.seigaiha {
+  background-color: var(--color-washi-deep);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20' viewBox='0 0 40 20'%3E%3Cg fill='none' stroke='%23d9768a' stroke-opacity='0.35'%3E%3Cpath d='M0 20a20 20 0 0 1 40 0M6 20a14 14 0 0 1 28 0M12 20a8 8 0 0 1 16 0'/%3E%3Cpath d='M-20 10a20 20 0 0 1 40 0M-14 10a14 14 0 0 1 28 0M-8 10a8 8 0 0 1 16 0M20 10a20 20 0 0 1 40 0M26 10a14 14 0 0 1 28 0M32 10a8 8 0 0 1 16 0'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 .vertical-text {
   writing-mode: vertical-rl;
   text-orientation: upright;
-  letter-spacing: 0.25em;
+  letter-spacing: 0.3em;
 }
 
-/* A row of glowing paper lanterns (chochin) used between sections */
-.lantern-row {
-  background-color: var(--color-night-2);
-  background-image:
-    radial-gradient(ellipse 9px 12px at 20px 50%, var(--color-lantern) 60%, transparent 62%),
-    radial-gradient(ellipse 9px 12px at 60px 50%, var(--color-gold) 60%, transparent 62%),
-    linear-gradient(to bottom, transparent 15%, rgba(255, 255, 255, 0.08) 15%, rgba(255, 255, 255, 0.08) 17%, transparent 17%);
-  background-size: 80px 100%;
-  filter: drop-shadow(0 0 6px rgba(255, 90, 54, 0.55));
-}
-
-/* Floating neon glows in the hero */
-.glow {
+/* Falling sakura petals */
+.petal {
   position: absolute;
-  border-radius: 9999px;
-  filter: blur(40px);
-  opacity: 0.55;
-  animation: drift ease-in-out infinite alternate;
+  top: -5%;
+  width: 14px;
+  height: 11px;
+  border-radius: 150% 0 150% 0;
+  background: linear-gradient(135deg, #fde4ea 0%, #f3c6cf 55%, #e79aab 100%);
+  opacity: 0.85;
+  animation: petal-fall linear infinite, petal-sway ease-in-out infinite alternate;
   pointer-events: none;
 }
-@keyframes drift {
-  from { transform: translate(0, 0) scale(1); }
-  to { transform: translate(30px, -40px) scale(1.15); }
+
+@keyframes petal-fall {
+  from {
+    transform: translateY(0) rotate(0deg);
+  }
+  to {
+    transform: translateY(110vh) rotate(540deg);
+  }
+}
+
+@keyframes petal-sway {
+  from {
+    margin-left: -30px;
+  }
+  to {
+    margin-left: 30px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .glow,
-  .flicker {
-    animation: none;
+  .petal {
+    display: none;
   }
   html {
     scroll-behavior: auto;

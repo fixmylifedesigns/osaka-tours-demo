@@ -46,7 +46,7 @@ export default function ContactForm() {
   };
 
   const field =
-    "mt-1.5 block w-full rounded-xl border border-night-3 bg-night px-4 py-3 text-base text-paper placeholder:text-mute/60 focus:border-cyan focus:outline-none focus:ring-2 focus:ring-cyan/25";
+    "mt-1.5 block w-full rounded-xl border border-sumi/15 bg-white px-4 py-3 text-base text-sumi placeholder:text-sumi/35 focus:border-shu focus:outline-none focus:ring-2 focus:ring-shu/20";
 
   return (
     <form name="contact" method="POST" onSubmit={onSubmit} noValidate className="space-y-4">
@@ -58,15 +58,15 @@ export default function ContactForm() {
         </label>
       </p>
 
-      <label className="block text-sm font-medium text-mute">
+      <label className="block text-sm font-medium">
         {c.name}
         <input name="name" type="text" autoComplete="name" required className={field} />
       </label>
-      <label className="block text-sm font-medium text-mute">
+      <label className="block text-sm font-medium">
         {c.email}
         <input name="email" type="email" inputMode="email" autoComplete="email" required className={field} />
       </label>
-      <label className="block text-sm font-medium text-mute">
+      <label className="block text-sm font-medium">
         {c.message}
         <textarea name="message" rows={5} required className={field} />
       </label>
@@ -74,14 +74,14 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="min-h-12 w-full rounded-xl bg-cyan px-6 font-bold text-night shadow-[0_0_18px_rgba(45,226,255,0.45)] transition hover:bg-paper disabled:opacity-60 sm:w-auto"
+        className="min-h-12 w-full rounded-xl bg-sumi px-6 font-medium text-washi transition hover:bg-shu disabled:opacity-60 sm:w-auto"
       >
         {status === "sending" ? c.sending : c.button}
       </button>
       <p
         role="status"
         aria-live="polite"
-        className={`min-h-6 text-sm ${status === "success" ? "text-cyan" : "text-[#ff9db5]"}`}
+        className={`min-h-6 text-sm ${status === "success" ? "text-[#3f6b3a]" : "text-shu"}`}
       >
         {message}
       </p>
