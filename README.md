@@ -1,6 +1,6 @@
 # Osaka Tours (demo)
 
-A waitlist site for Kyoto tours from an Osaka-based guide, in English, Spanish and Japanese.
+A waitlist site for Osaka night tours (food, neon streets, local bars), in English, Spanish and Japanese.
 Live at **https://osakatours.netlify.app**.
 
 Built with Next.js (App Router, JavaScript, Tailwind CSS, `src/` folder), hosted on Netlify,
@@ -12,7 +12,7 @@ with a Mailchimp waitlist, a Netlify Forms contact form and a Stripe Payment Lin
 | --- | --- |
 | Any text (EN / ES / JA) | `src/lib/translations.js` |
 | Colors and fonts | `src/app/globals.css` |
-| Kyoto photo, page layout | `src/components/HomePage.js` |
+| Osaka photo, page layout | `src/components/HomePage.js` |
 | Contact form fields | `src/components/ContactForm.js` **and** `public/__forms.html` (same names) |
 | The PDF buyers download | `public/osaka-tours-website-prompt.pdf` |
 

@@ -42,8 +42,8 @@ export default function WaitlistForm() {
 
   if (!MAILCHIMP_URL) {
     return (
-      <p className="rounded-xl border border-sakura/40 bg-white/10 px-4 py-4 text-sakura">
-        🌸 {w.comingSoon}
+      <p className="rounded-xl border border-neon/40 bg-night/40 px-4 py-4 text-paper">
+        🏮 {w.comingSoon}
       </p>
     );
   }
@@ -63,12 +63,12 @@ export default function WaitlistForm() {
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder={w.placeholder}
-          className="min-h-12 w-full flex-1 rounded-xl border border-washi/20 bg-washi px-4 text-base text-sumi placeholder:text-sumi/40 focus:outline-none focus:ring-2 focus:ring-sakura"
+          className="min-h-12 w-full flex-1 rounded-xl border border-night-3 bg-night px-4 text-base text-paper placeholder:text-mute/60 focus:outline-none focus:ring-2 focus:ring-cyan"
         />
         <button
           type="submit"
           disabled={status === "sending"}
-          className="min-h-12 rounded-xl bg-shu px-6 font-medium text-washi shadow-sm transition hover:bg-shu-dark disabled:opacity-60"
+          className="min-h-12 rounded-xl bg-neon px-6 font-bold text-night shadow-[0_0_18px_rgba(255,61,139,0.55)] transition hover:bg-neon-dark disabled:opacity-60"
         >
           {status === "sending" ? w.sending : w.button}
         </button>
@@ -76,7 +76,7 @@ export default function WaitlistForm() {
       <p
         role="status"
         aria-live="polite"
-        className={`mt-3 min-h-6 text-sm ${status === "success" ? "text-sakura" : "text-[#ffb4a8]"}`}
+        className={`mt-3 min-h-6 text-sm ${status === "success" ? "text-cyan" : "text-[#ff9db5]"}`}
       >
         {message}
       </p>

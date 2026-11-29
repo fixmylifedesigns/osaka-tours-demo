@@ -11,29 +11,29 @@ export const translations = {
   en: {
     nav: { tours: "Tours", waitlist: "Waitlist", faq: "FAQ", contact: "Contact" },
     hero: {
-      eyebrow: "Osaka-based guide · Kyoto tours",
-      title: "Your first time in Kyoto, with a friend who lives here.",
+      eyebrow: "Osaka night tours · English & Español",
+      title: "Your first night in Osaka, with a friend who lives here.",
       subtitle:
-        "Relaxed small-group tours in English and Spanish for first-time visitors, starting from Osaka. Tours open soon. Join the waitlist to get the first dates.",
+        "Small-group night tours in English and Spanish for first-time visitors: neon streets, street food and the bars locals actually go to. Tours open soon. Join the waitlist to get the first dates.",
       ctaPrimary: "Join the waitlist",
       ctaSecondary: "Ask a question",
-      vertical: "京都へようこそ",
+      vertical: "大阪の夜へようこそ",
     },
     features: {
       kicker: "Why tour with me",
-      title: "Kyoto without the stress",
+      title: "Osaka after dark, without the guesswork",
       items: [
         {
-          title: "Made for first-timers",
-          text: "Which temples are worth it, how the trains work, how to bow, pay and eat. I explain the little things nobody tells you.",
+          title: "Eat like a local",
+          text: "Takoyaki, kushikatsu, okonomiyaki and the tiny counters with no English menu. I order, you eat.",
+        },
+        {
+          title: "Neon and hidden alleys",
+          text: "The lights of Dotonbori, retro Shinsekai and the back streets of Ura-Namba that most visitors walk right past.",
         },
         {
           title: "In your language",
-          text: "Tours in English or Spanish. I handle the Japanese, so you can just enjoy the day.",
-        },
-        {
-          title: "We start in Osaka",
-          text: "Meet me in Osaka and we ride to Kyoto together. No guessing which train or ticket to buy.",
+          text: "Tours in English or Spanish. I handle the Japanese, the ordering and the bar etiquette, so you just enjoy the night.",
         },
       ],
     },
@@ -45,7 +45,7 @@ export const translations = {
       button: "Join the waitlist",
       sending: "Sending…",
       success: "You're on the list! Check your inbox to confirm.",
-      already: "You're already on the list. See you in Kyoto!",
+      already: "You're already on the list. See you in Osaka!",
       invalid: "Please enter a valid email address.",
       error: "Something went wrong. Please try again in a moment.",
       comingSoon: "The waitlist opens very soon. Please check back in a day or two!",
@@ -60,15 +60,19 @@ export const translations = {
         },
         {
           q: "Why a Dominican tour guide in Japan?",
-          a: "Because I was a first-time visitor once too. I remember what surprised me and what confused me, and I know the places I'd show a friend. You get a local's knowledge with Caribbean warmth.",
+          a: "Because I was a first-time visitor once too. I remember what surprised me and what confused me, and I know where I'd take a friend on a night out. You get a local's knowledge with Caribbean energy.",
         },
         {
           q: "When do tours start?",
           a: "Very soon. Join the waitlist and you'll be the first to get the dates.",
         },
         {
-          q: "Do tours start in Osaka or Kyoto?",
-          a: "Most tours meet in Osaka and we take the train to Kyoto together. That's under an hour. If you're staying in Kyoto, we can meet there.",
+          q: "Where do tours start?",
+          a: "Most tours meet in Namba in the early evening and end around Dotonbori or Shinsekai, close to the trains back to your hotel.",
+        },
+        {
+          q: "Do I have to drink alcohol?",
+          a: "Not at all. Every stop has non-alcoholic drinks, and the food is the real star of the night.",
         },
         {
           q: "It's my first time in Japan. Is that OK?",
@@ -88,7 +92,7 @@ export const translations = {
     contact: {
       kicker: "Contact",
       title: "Say hello",
-      text: "Questions about Kyoto, dates or private tours? Send me a message.",
+      text: "Questions about Osaka, dates or private tours? Send me a message.",
       name: "Name",
       email: "Email",
       message: "Message",
@@ -107,7 +111,7 @@ export const translations = {
     },
     footer: {
       made: "Made in Osaka",
-      photo: "Photo: Su San Lee on Unsplash",
+      photo: "Photo: Sarmat Batagov on Unsplash",
       demo: "Demo website",
     },
   },
@@ -115,29 +119,29 @@ export const translations = {
   es: {
     nav: { tours: "Tours", waitlist: "Lista", faq: "Preguntas", contact: "Contacto" },
     hero: {
-      eyebrow: "Guía en Osaka · Tours por Kioto",
-      title: "Tu primera vez en Kioto, con un amigo que vive aquí.",
+      eyebrow: "Tours nocturnos en Osaka · Español & English",
+      title: "Tu primera noche en Osaka, con un amigo que vive aquí.",
       subtitle:
-        "Tours tranquilos en grupos pequeños, en español e inglés, para quienes visitan por primera vez, saliendo desde Osaka. Muy pronto abrimos. Únete a la lista de espera para recibir las primeras fechas.",
+        "Tours nocturnos en grupos pequeños, en español e inglés, para quienes visitan Osaka por primera vez: calles de neón, comida callejera y los bares a los que van los de aquí. Muy pronto abrimos. Únete a la lista de espera para recibir las primeras fechas.",
       ctaPrimary: "Unirme a la lista",
       ctaSecondary: "Hacer una pregunta",
-      vertical: "京都へようこそ",
+      vertical: "大阪の夜へようこそ",
     },
     features: {
       kicker: "Por qué conmigo",
-      title: "Kioto sin estrés",
+      title: "Osaka de noche, sin adivinar",
       items: [
         {
-          title: "Pensado para primerizos",
-          text: "Qué templos valen la pena, cómo funcionan los trenes, cómo saludar, pagar y comer. Te explico los detalles que nadie te cuenta.",
+          title: "Come como un local",
+          text: "Takoyaki, kushikatsu, okonomiyaki y esas barras pequeñitas sin menú en inglés. Yo pido, tú comes.",
+        },
+        {
+          title: "Neón y callejones escondidos",
+          text: "Las luces de Dotonbori, el ambiente retro de Shinsekai y las calles de Ura-Namba por las que casi todos los turistas pasan de largo.",
         },
         {
           title: "En tu idioma",
-          text: "Tours en español o inglés. Yo me encargo del japonés y tú solo disfrutas del día.",
-        },
-        {
-          title: "Salimos desde Osaka",
-          text: "Nos vemos en Osaka y vamos juntos a Kioto. Sin adivinar qué tren o qué boleto comprar.",
+          text: "Tours en español o inglés. Yo me encargo del japonés, de pedir y de las costumbres de los bares; tú solo disfrutas la noche.",
         },
       ],
     },
@@ -149,7 +153,7 @@ export const translations = {
       button: "Unirme a la lista",
       sending: "Enviando…",
       success: "¡Ya estás en la lista! Revisa tu correo para confirmar.",
-      already: "Ya estabas en la lista. ¡Nos vemos en Kioto!",
+      already: "Ya estabas en la lista. ¡Nos vemos en Osaka!",
       invalid: "Escribe un email válido, por favor.",
       error: "Algo salió mal. Inténtalo de nuevo en un momento.",
       comingSoon: "La lista de espera abre muy pronto. ¡Vuelve en uno o dos días!",
@@ -164,15 +168,19 @@ export const translations = {
         },
         {
           q: "¿Por qué un guía dominicano en Japón?",
-          a: "Porque yo también fui turista por primera vez. Recuerdo lo que me sorprendió y lo que me confundió, y sé qué lugares le enseñaría a un amigo. Conocimiento local con calor caribeño.",
+          a: "Porque yo también fui turista por primera vez. Recuerdo lo que me sorprendió y lo que me confundió, y sé adónde llevaría a un amigo una noche de salida. Conocimiento local con energía caribeña.",
         },
         {
           q: "¿Cuándo empiezan los tours?",
           a: "Muy pronto. Únete a la lista de espera y serás de los primeros en recibir las fechas.",
         },
         {
-          q: "¿Los tours salen de Osaka o de Kioto?",
-          a: "La mayoría salen de Osaka y vamos juntos en tren a Kioto. Son menos de una hora. Si te quedas en Kioto, nos vemos allí.",
+          q: "¿Dónde empiezan los tours?",
+          a: "La mayoría empiezan en Namba al anochecer y terminan por Dotonbori o Shinsekai, cerca de los trenes para volver a tu hotel.",
+        },
+        {
+          q: "¿Tengo que tomar alcohol?",
+          a: "Para nada. En cada parada hay bebidas sin alcohol, y la verdadera estrella de la noche es la comida.",
         },
         {
           q: "Es mi primera vez en Japón. ¿Está bien?",
@@ -192,7 +200,7 @@ export const translations = {
     contact: {
       kicker: "Contacto",
       title: "Escríbeme",
-      text: "¿Preguntas sobre Kioto, fechas o tours privados? Mándame un mensaje.",
+      text: "¿Preguntas sobre Osaka, fechas o tours privados? Mándame un mensaje.",
       name: "Nombre",
       email: "Email",
       message: "Mensaje",
@@ -211,7 +219,7 @@ export const translations = {
     },
     footer: {
       made: "Hecho en Osaka",
-      photo: "Foto: Su San Lee en Unsplash",
+      photo: "Foto: Sarmat Batagov en Unsplash",
       demo: "Sitio de demostración",
     },
   },
@@ -219,29 +227,29 @@ export const translations = {
   ja: {
     nav: { tours: "ツアー", waitlist: "先行登録", faq: "よくある質問", contact: "お問い合わせ" },
     hero: {
-      eyebrow: "大阪在住ガイド · 京都ツアー",
-      title: "はじめての京都を、ここに住む友だちと。",
+      eyebrow: "大阪ナイトツアー · 英語・スペイン語",
+      title: "はじめての大阪の夜を、ここに住む友だちと。",
       subtitle:
-        "はじめて日本に来る方のための、英語・スペイン語の少人数ツアー。大阪から出発します。まもなく開始。先行登録で最初の日程をいち早くお知らせします。",
+        "はじめて大阪に来る方のための、英語・スペイン語の少人数ナイトツアー。ネオン街、食べ歩き、地元の人が通う飲み屋へ。まもなく開始。先行登録で最初の日程をいち早くお知らせします。",
       ctaPrimary: "先行登録する",
       ctaSecondary: "質問する",
-      vertical: "京都へようこそ",
+      vertical: "大阪の夜へようこそ",
     },
     features: {
       kicker: "ツアーの特徴",
-      title: "ストレスのない京都旅",
+      title: "迷わず楽しむ、夜の大阪",
       items: [
         {
-          title: "はじめての方向け",
-          text: "行く価値のあるお寺、電車の乗り方、あいさつ、支払い、食事のマナー。誰も教えてくれない小さなことまで説明します。",
+          title: "地元の味を食べ歩き",
+          text: "たこ焼き、串カツ、お好み焼き、そして英語メニューのない小さなカウンター。注文はおまかせください。",
+        },
+        {
+          title: "ネオンと路地裏",
+          text: "道頓堀の光、レトロな新世界、そして観光客が通り過ぎてしまう裏なんばの路地へ。",
         },
         {
           title: "あなたの言葉で",
-          text: "英語またはスペイン語でご案内。日本語はおまかせください。",
-        },
-        {
-          title: "大阪から出発",
-          text: "大阪で待ち合わせて、一緒に京都へ。どの電車や切符を買えばいいか迷いません。",
+          text: "英語またはスペイン語でご案内。日本語、注文、お店でのマナーはおまかせ。夜を楽しむだけでOKです。",
         },
       ],
     },
@@ -253,7 +261,7 @@ export const translations = {
       button: "先行登録する",
       sending: "送信中…",
       success: "登録しました！確認メールをチェックしてください。",
-      already: "すでに登録済みです。京都でお会いしましょう！",
+      already: "すでに登録済みです。大阪でお会いしましょう！",
       invalid: "正しいメールアドレスを入力してください。",
       error: "エラーが発生しました。しばらくしてからもう一度お試しください。",
       comingSoon: "先行登録はまもなく開始します。1〜2日後にもう一度ご覧ください！",
@@ -268,15 +276,19 @@ export const translations = {
         },
         {
           q: "なぜドミニカ人のガイドが日本に？",
-          a: "私も最初はただの旅行者でした。驚いたこと、戸惑ったことを覚えているので、友だちに見せたい場所がわかります。地元の知識とカリブの温かさでご案内します。",
+          a: "私も最初はただの旅行者でした。驚いたこと、戸惑ったことを覚えているので、友だちを夜に連れて行きたい場所がわかります。地元の知識とカリブのノリでご案内します。",
         },
         {
           q: "ツアーはいつから？",
           a: "まもなく開始します。先行登録すると、最初の日程をいち早くお届けします。",
         },
         {
-          q: "集合は大阪？京都？",
-          a: "ほとんどのツアーは大阪で集合し、一緒に電車で京都へ向かいます（1時間以内）。京都に泊まっている方は京都で合流できます。",
+          q: "集合場所はどこ？",
+          a: "ほとんどのツアーは夕方になんばで集合し、道頓堀か新世界あたりで解散します。ホテルへ帰る電車もすぐ近くです。",
+        },
+        {
+          q: "お酒を飲まないといけない？",
+          a: "いいえ。どのお店にもノンアルコールの飲み物があります。夜の主役は食べ物です。",
         },
         {
           q: "日本ははじめてですが大丈夫？",
@@ -296,7 +308,7 @@ export const translations = {
     contact: {
       kicker: "お問い合わせ",
       title: "お気軽にどうぞ",
-      text: "京都のこと、日程、プライベートツアーについてなど、メッセージをお送りください。",
+      text: "大阪のこと、日程、プライベートツアーについてなど、メッセージをお送りください。",
       name: "お名前",
       email: "メールアドレス",
       message: "メッセージ",
@@ -315,7 +327,7 @@ export const translations = {
     },
     footer: {
       made: "大阪で制作",
-      photo: "写真：Su San Lee（Unsplash）",
+      photo: "写真：Sarmat Batagov（Unsplash）",
       demo: "デモサイト",
     },
   },
