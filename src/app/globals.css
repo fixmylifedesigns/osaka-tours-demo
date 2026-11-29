@@ -1,26 +1,90 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Site colors and fonts. Change a color here and it updates everywhere. */
+@theme {
+  --color-washi: #faf6ef; /* paper background */
+  --color-washi-deep: #f1e9dc;
+  --color-sumi: #221c1a; /* ink text */
+  --color-shu: #b8322a; /* torii vermilion */
+  --color-shu-dark: #93251f;
+  --color-sakura: #f3c6cf;
+  --color-sakura-deep: #d9768a;
+  --color-kin: #b08d57; /* soft gold */
+
+  --font-serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-sans: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-washi);
+  color: var(--color-sumi);
+  font-family: var(--font-sans);
+}
+
+/* Seigaiha (blue-ocean wave) pattern used on section bands */
+.seigaiha {
+  background-color: var(--color-washi-deep);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20' viewBox='0 0 40 20'%3E%3Cg fill='none' stroke='%23d9768a' stroke-opacity='0.35'%3E%3Cpath d='M0 20a20 20 0 0 1 40 0M6 20a14 14 0 0 1 28 0M12 20a8 8 0 0 1 16 0'/%3E%3Cpath d='M-20 10a20 20 0 0 1 40 0M-14 10a14 14 0 0 1 28 0M-8 10a8 8 0 0 1 16 0M20 10a20 20 0 0 1 40 0M26 10a14 14 0 0 1 28 0M32 10a8 8 0 0 1 16 0'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.vertical-text {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  letter-spacing: 0.3em;
+}
+
+/* Falling sakura petals */
+.petal {
+  position: absolute;
+  top: -5%;
+  width: 14px;
+  height: 11px;
+  border-radius: 150% 0 150% 0;
+  background: linear-gradient(135deg, #fde4ea 0%, #f3c6cf 55%, #e79aab 100%);
+  opacity: 0.85;
+  animation: petal-fall linear infinite, petal-sway ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes petal-fall {
+  from {
+    transform: translateY(0) rotate(0deg);
+  }
+  to {
+    transform: translateY(110vh) rotate(540deg);
+  }
+}
+
+@keyframes petal-sway {
+  from {
+    margin-left: -30px;
+  }
+  to {
+    margin-left: 30px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .petal {
+    display: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* FAQ accordion marker */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .faq-plus {
+  transform: rotate(45deg);
 }

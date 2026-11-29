@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Osaka Tours (demo)
 
-## Getting Started
+A waitlist site for Kyoto tours from an Osaka-based guide, in English, Spanish and Japanese.
+Live at **https://osakatours.netlify.app**.
 
-First, run the development server:
+Built with Next.js (App Router, JavaScript, Tailwind CSS, `src/` folder), hosted on Netlify,
+with a Mailchimp waitlist, a Netlify Forms contact form and a Stripe Payment Link (test mode).
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Where to change things
+
+| To change… | Edit |
+| --- | --- |
+| Any text (EN / ES / JA) | `src/lib/translations.js` |
+| Colors and fonts | `src/app/globals.css` |
+| Kyoto photo, page layout | `src/components/HomePage.js` |
+| Contact form fields | `src/components/ContactForm.js` **and** `public/__forms.html` (same names) |
+| The PDF buyers download | `public/osaka-tours-website-prompt.pdf` |
+
+Every push to `main` deploys automatically on Netlify.
+
+## Netlify environment variables
+
+Set in Netlify → Project configuration → Environment variables. Redeploy after changing them.
+
+| Name | What it is |
+| --- | --- |
+| `NEXT_PUBLIC_MAILCHIMP_URL` | Mailchimp embedded form action URL (`/subscribe/post?…` or `/subscribe/post-json?…`) |
+| `NEXT_PUBLIC_MAILCHIMP_TAGS` | Mailchimp tag ID for `demo-website` (a number) |
+| `NEXT_PUBLIC_STRIPE_PAYMENT_LINK` | Stripe Payment Link URL (test mode for now) |
+
+If a variable is missing, that part of the page shows a friendly "coming soon" message instead of breaking.
+
+## Stripe Payment Link setup
+
+After payment, the link redirects to:
+
+```
+https://osakatours.netlify.app/thank-you?session_id={CHECKOUT_SESSION_ID}
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The thank-you page shows the PDF download. This is a demo: the PDF is a public file, so it isn't truly locked.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Run locally
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm install
+npm run dev
+```
