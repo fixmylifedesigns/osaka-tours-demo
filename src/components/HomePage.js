@@ -72,7 +72,7 @@ export default function HomePage() {
           <div className="absolute inset-0 -z-10 bg-gradient-to-t from-sumi via-sumi/55 to-sumi/10" />
           <Petals />
 
-          <p className="vertical-text absolute top-10 right-5 hidden font-serif text-2xl text-washi/90 sm:block md:right-10 md:text-3xl">
+          <p className="vertical-text absolute top-10 right-5 hidden font-serif text-2xl text-washi text-outline sm:block md:right-10 md:text-3xl">
             {t.hero.vertical}
           </p>
 
@@ -80,10 +80,10 @@ export default function HomePage() {
             <p className="inline-flex items-center gap-2 rounded-full border border-washi/25 bg-sumi/30 px-3 py-1 text-xs tracking-wider text-sakura backdrop-blur sm:text-sm">
               🌸 {t.hero.eyebrow}
             </p>
-            <h1 className="mt-5 max-w-3xl font-serif text-4xl leading-tight font-bold text-washi sm:text-6xl">
+            <h1 className="mt-5 max-w-3xl font-serif text-4xl leading-tight font-bold text-washi text-outline-lg sm:text-6xl">
               {t.hero.title}
             </h1>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-washi/85 sm:text-lg">
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-washi text-outline sm:text-lg">
               {t.hero.subtitle}
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
